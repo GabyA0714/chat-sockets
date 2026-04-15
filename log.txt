@@ -1,0 +1,7 @@
+2026-03-27 20:41:45 | 127.0.0.1 | bueno aca otra vez probando porque hice lio
+2026-03-27 20:42:28 | 127.0.0.1 | no me funciono el log txt, vamos de nuevo
+2026-04-15 15:29:24 | 127.0.0.1:52531 | hola , nueva prueba antes de enviar el PFO
+2026-04-15 15:29:54 | 127.0.0.1:52531 | otra prueba
+2026-04-15 15:30:18 | 127.0.0.1:52531 | si no escribo bien exito 
+2026-04-15 15:31:46 | 127.0.0.1:52541 | me olvide de probar el mensaje vacio
+2026-04-15 15:31:56 | 127.0.0.1:52541 | genial jajaj
